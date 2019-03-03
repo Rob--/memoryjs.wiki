@@ -26,3 +26,4 @@ nw-gyp clean configure build --arch=x64 --target=0.15.4
 
 If you get ```gyp info ok``` you should be good to go.
 
+If you still have an error when using Electron try rebuild tools: https://electronjs.org/docs/tutorial/using-native-node-modules#installing-modules-and-rebuilding-for-electron
