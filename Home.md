@@ -1,29 +1,27 @@
-The notesbelow for building this library for Node Webkit are courtesy of [LiamKarlMitchell](https://github.com/LiamKarlMitchell), first posted [here](https://github.com/Rob--/memoryjs/issues/23).
+# What is `memoryjs`?
 
-# Building for Node Webkit
+`memoryjs` is a Node add-on that allows users to call Windows API functions from JavaScript. `memoryjs` is a wrapper around these functions making it easy for users to read and write process memory using standard WinAPI functions such as `ReadProcessMemory` and `WriteProcessMemory`.
 
-We need to install nw-gyp and configure target to the appropriate version of node webkit and architecture.
+# Why?
 
-If you are not sure what version of Node Webkit you have.
-You can run this in the debug console.
+Why not? By calling WinAPI functions from Node.js we are simply introducing new possibilities such as creating game hacks with awesome interfaces using Node Webkit or Electron. It also greatly simplifies the case where process memory is read and reported to a website for visualisation or statistics collection (e.g. PUBG map hack).
 
-```js
-console.log("nw " + process.versions.nw + " " + process.arch + " node " + process.versions.node)
-```
+# Features
 
-Note: I am using Python 2.7.12 for compiling.
-https://www.python.org/downloads/release/python-2712/
+- List all open processes
+- List all modules associated with a process
+- Find a specific module within a process
+- Read process memory
+- Write process memory
+- Read buffers from memory
+- Write buffer to memory
+- Change memory protection
+- Reserve/allocate, commit or change regions of memory
+- Pattern scanning
+- Execute a function within a process
 
-I run the command from a Visual Studio 2017 command prompt window and have already changed directory to the memoryjs directory.
-
-Note: I have nw version 0.15.4 and x64.
-Change yours as needed below.
-
-```bash
-npm install -g nw-gyp
-nw-gyp clean configure build --arch=x64 --target=0.15.4
-```
-
-If you get ```gyp info ok``` you should be good to go.
-
-If you still have an error when using Electron try rebuild tools: https://electronjs.org/docs/tutorial/using-native-node-modules#installing-modules-and-rebuilding-for-electron
+Functions that this library directly exposes from the WinAPI:
+- [ReadProcessMemory](https://docs.microsoft.com/en-us/windows/desktop/api/memoryapi/nf-memoryapi-readprocessmemory)
+- [WriteProcessMemory](https://docs.microsoft.com/en-us/windows/desktop/api/memoryapi/nf-memoryapi-writeprocessmemory)
+- [VirtualProtectEx](https://docs.microsoft.com/en-us/windows/desktop/api/memoryapi/nf-memoryapi-virtualprotectex)
+- [VirtualAllocEx](https://docs.microsoft.com/en-us/windows/desktop/api/memoryapi/nf-memoryapi-virtualallocex)
