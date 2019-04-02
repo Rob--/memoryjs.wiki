@@ -53,7 +53,7 @@ const vector4 = { w: 0.0, x: 0.0, y: 0.0, z: 0.0 };
 - **dataType** - the type of data being read
 - **callback** - has two parameters:
   - **error** - error message (if one occurred)
-  - **value*** - the value read from memory
+  - **value** - the value read from memory
 
 **returns (if no callback provided)**: the value read from memory
 
