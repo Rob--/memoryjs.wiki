@@ -30,15 +30,26 @@ Refer to MSDN's [Memory Protection Constants](https://docs.microsoft.com/en-us/w
 
 ## Functions
 
-### setProtection(handle, address, size, protection)
+### setProtection(handle, address, size, protection[, callback])
 
 - **handle** - the handle of the process, retrieved from calling `openProcess`
 - **address** - address of the region in memory whose access protection attributes are to be changed
 - **size** - size of the memory region to change in bytes
 - **protection** - the type of protection to be set, has to be one of the constants referenced above
+- **callback** - has two parameters:
+  - **error** - error message (if one occurred)
+  - **oldProtection** - the previous access protection of the memory region
+
+**returns (if no callback provided)**: the previous access protection of the memory region
 
 Changes the protection of a specified memory region.
 
 ```javascript
+// synchronously
 const oldProtection = memoryjs.setProtection(handle, address, size, protection);
+
+// asynchronously
+memoryjs.setProtection(handle, address, size, protection, (error, oldProtection) => {
+
+});
 ```
