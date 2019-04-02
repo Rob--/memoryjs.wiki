@@ -14,4 +14,6 @@
 - [Buffers](https://github.com/Rob--/memoryjs/wiki/Buffers)
   - [Writing Objects](https://github.com/Rob--/memoryjs/wiki/Buffers#writing-a-generic-structure)
   - [Reading Objects](https://github.com/Rob--/memoryjs/wiki/Buffers#reading-a-generic-structure)
+- [Protection](https://github.com/Rob--/memoryjs/wiki/Protection)
+  - [Protection Type](https://github.com/Rob--/memoryjs/wiki/Protection#protection-type)
 - [Node Webkit & Electron](https://github.com/Rob--/memoryjs/wiki/Node-Webkit-&-Electron)
