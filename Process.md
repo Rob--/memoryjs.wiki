@@ -68,3 +68,13 @@ memoryjs.getProcesses((error, processes) => {
 
 });
 ```
+
+### closeProcess(handle)
+
+- **handle** -  the handle of the process, retrieved from calling `openProcess`
+
+Closes the handle on the opened process.
+
+```javascript
+memoryjs.closeProcess(processObject.handle);
+```
