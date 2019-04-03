@@ -17,3 +17,4 @@
 - [Protection](https://github.com/Rob--/memoryjs/wiki/Protection)
   - [Protection Type](https://github.com/Rob--/memoryjs/wiki/Protection#protection-type)
 - [Node Webkit & Electron](https://github.com/Rob--/memoryjs/wiki/Node-Webkit-&-Electron)
+- [Old README](https://github.com/Rob--/memoryjs/wiki/Old-README)
